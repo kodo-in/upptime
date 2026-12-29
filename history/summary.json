@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.kodo.in.ico",
     "slug": "payouts-ui",
     "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.97%",
+    "uptime": "99.97%",
+    "uptimeDay": "88.40%",
+    "uptimeWeek": "98.34%",
+    "uptimeMonth": "99.59%",
+    "uptimeYear": "99.94%",
     "time": 1149,
     "timeDay": 827,
     "timeWeek": 988,
@@ -22,7 +22,7 @@
       "2026-09-11": 42,
       "2026-10-23": 2,
       "2026-12-02": 12,
-      "2026-12-29": 2
+      "2026-12-29": 167
     }
   },
   {
@@ -30,17 +30,17 @@
     "url": "https://api.kodo.in/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.kodo.in.ico",
     "slug": "payouts-api",
-    "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "98.35%",
-    "uptimeWeek": "99.76%",
-    "uptimeMonth": "99.95%",
-    "uptimeYear": "99.93%",
+    "status": "up",
+    "uptime": "99.90%",
+    "uptimeDay": "86.95%",
+    "uptimeWeek": "98.14%",
+    "uptimeMonth": "99.57%",
+    "uptimeYear": "99.90%",
     "time": 1360,
-    "timeDay": 1322,
-    "timeWeek": 1135,
-    "timeMonth": 1181,
-    "timeYear": 1284,
+    "timeDay": 1221,
+    "timeWeek": 1122,
+    "timeMonth": 1176,
+    "timeYear": 1283,
     "dailyMinutesDown": {
       "2026-01-29": 78,
       "2026-02-04": 44,
@@ -51,7 +51,7 @@
       "2026-04-11": 15,
       "2026-04-30": 33,
       "2026-09-11": 61,
-      "2026-12-29": 24
+      "2026-12-29": 188
     }
   },
   {
@@ -60,11 +60,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/app.kodo.com.ico",
     "slug": "p2-p-ui",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "uptime": "99.98%",
+    "uptimeDay": "88.43%",
+    "uptimeWeek": "98.35%",
+    "uptimeMonth": "99.62%",
+    "uptimeYear": "99.96%",
     "time": 867,
     "timeDay": 545,
     "timeWeek": 745,
@@ -72,7 +72,7 @@
     "timeYear": 855,
     "dailyMinutesDown": {
       "2026-09-11": 42,
-      "2026-12-29": 1
+      "2026-12-29": 167
     }
   },
   {
@@ -81,11 +81,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.kodo.com.ico",
     "slug": "p2-p-identity-api",
     "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "89.37%",
-    "uptimeWeek": "98.48%",
-    "uptimeMonth": "99.65%",
-    "uptimeYear": "99.96%",
+    "uptime": "99.96%",
+    "uptimeDay": "77.87%",
+    "uptimeWeek": "96.84%",
+    "uptimeMonth": "99.27%",
+    "uptimeYear": "99.93%",
     "time": 864,
     "timeDay": 626,
     "timeWeek": 743,
@@ -93,7 +93,7 @@
     "timeYear": 851,
     "dailyMinutesDown": {
       "2026-09-11": 61,
-      "2026-12-29": 64,
+      "2026-12-29": 229,
       "2026-12-28": 90
     }
   },
@@ -103,11 +103,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.kodo.com.ico",
     "slug": "p2-p-form-api",
     "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "89.40%",
-    "uptimeWeek": "98.49%",
-    "uptimeMonth": "99.65%",
-    "uptimeYear": "99.96%",
+    "uptime": "99.96%",
+    "uptimeDay": "77.90%",
+    "uptimeWeek": "96.84%",
+    "uptimeMonth": "99.27%",
+    "uptimeYear": "99.93%",
     "time": 562,
     "timeDay": 392,
     "timeWeek": 626,
@@ -115,7 +115,7 @@
     "timeYear": 625,
     "dailyMinutesDown": {
       "2026-09-11": 71,
-      "2026-12-29": 64,
+      "2026-12-29": 229,
       "2026-12-28": 89
     }
   },
@@ -125,11 +125,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.kodo.com.ico",
     "slug": "treasury-api",
     "status": "down",
-    "uptime": "99.94%",
-    "uptimeDay": "94.24%",
-    "uptimeWeek": "99.18%",
-    "uptimeMonth": "99.81%",
-    "uptimeYear": "99.94%",
+    "uptime": "99.88%",
+    "uptimeDay": "82.75%",
+    "uptimeWeek": "97.54%",
+    "uptimeMonth": "99.43%",
+    "uptimeYear": "99.88%",
     "time": 636,
     "timeDay": 290,
     "timeWeek": 544,
@@ -138,7 +138,7 @@
     "dailyMinutesDown": {
       "2026-09-11": 75,
       "2026-09-24": 8,
-      "2026-12-29": 83
+      "2026-12-29": 248
     }
   },
   {
@@ -147,11 +147,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/north.kodo.com.ico",
     "slug": "treasury-ui",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.94%",
+    "uptimeDay": "88.49%",
+    "uptimeWeek": "98.36%",
+    "uptimeMonth": "99.62%",
+    "uptimeYear": "99.94%",
     "time": 1119,
     "timeDay": 687,
     "timeWeek": 960,
@@ -159,7 +159,7 @@
     "timeYear": 1119,
     "dailyMinutesDown": {
       "2026-09-11": 3,
-      "2026-12-29": 0
+      "2026-12-29": 166
     }
   }
 ]
